@@ -1,0 +1,924 @@
+{
+    "meta": {
+        "siteName": "BouwTalent Demo",
+        "brandTagline": "Recruitment voor bouw, renovatie, utiliteit en service & onderhoud",
+        "country": "NL",
+        "lastUpdated": "2025-12-14",
+        "language": "nl-NL"
+    },
+    "taxonomies": {
+        "intents": [
+            {
+                "key": "werkgevers",
+                "label": "Werkgevers"
+            },
+            {
+                "key": "kandidaten",
+                "label": "Kandidaten"
+            }
+        ],
+        "services": [
+            {
+                "key": "werving-selectie",
+                "label": "Werving & selectie"
+            },
+            {
+                "key": "detachering",
+                "label": "Detachering"
+            },
+            {
+                "key": "interim-zzp",
+                "label": "Interim & ZZP"
+            }
+        ],
+        "sectors": [
+            {
+                "key": "woningbouw",
+                "label": "Woningbouw"
+            },
+            {
+                "key": "utiliteitsbouw",
+                "label": "Utiliteitsbouw"
+            },
+            {
+                "key": "renovatie",
+                "label": "Renovatie"
+            },
+            {
+                "key": "service-onderhoud",
+                "label": "Service & onderhoud"
+            },
+            {
+                "key": "gevelbouw",
+                "label": "Gevelbouw"
+            }
+        ]
+    },
+    "regions": [
+        {
+            "slug": "utrecht",
+            "name": "Utrecht",
+            "province": "Utrecht",
+            "market": {
+                "demandIndex": 4,
+                "competitionIndex": 4,
+                "salaryAdjustmentPct": 2,
+                "notes": [
+                    "Veel utiliteitsbouw en renovatie in en rond de stad.",
+                    "Gemiddeld hogere concurrentie op senior uitvoerders."
+                ]
+            }
+        },
+        {
+            "slug": "amsterdam",
+            "name": "Amsterdam",
+            "province": "Noord-Holland",
+            "market": {
+                "demandIndex": 4,
+                "competitionIndex": 5,
+                "salaryAdjustmentPct": 6,
+                "notes": [
+                    "Sterke vraag naar projectleiding en BIM-rollen.",
+                    "Salarisdruk hoger door schaarste."
+                ]
+            }
+        },
+        {
+            "slug": "rotterdam",
+            "name": "Rotterdam",
+            "province": "Zuid-Holland",
+            "market": {
+                "demandIndex": 5,
+                "competitionIndex": 4,
+                "salaryAdjustmentPct": 4,
+                "notes": [
+                    "Veel grote projecten en renovatie-/transformatieopgaven.",
+                    "Interim/ZZP vraag relatief hoog."
+                ]
+            }
+        },
+        {
+            "slug": "den-haag",
+            "name": "Den Haag",
+            "province": "Zuid-Holland",
+            "market": {
+                "demandIndex": 3,
+                "competitionIndex": 3,
+                "salaryAdjustmentPct": 2,
+                "notes": [
+                    "Veel woningbouw en service & onderhoud.",
+                    "Goede kansen voor werkorganisatoren en planners."
+                ]
+            }
+        },
+        {
+            "slug": "eindhoven",
+            "name": "Eindhoven",
+            "province": "Noord-Brabant",
+            "market": {
+                "demandIndex": 4,
+                "competitionIndex": 3,
+                "salaryAdjustmentPct": 1,
+                "notes": [
+                    "Sterke utiliteitsbouw en engineering-rollen (Revit).",
+                    "BIM-profielen hebben vaak meerdere opties."
+                ]
+            }
+        },
+        {
+            "slug": "zwolle",
+            "name": "Zwolle",
+            "province": "Overijssel",
+            "market": {
+                "demandIndex": 3,
+                "competitionIndex": 2,
+                "salaryAdjustmentPct": 0,
+                "notes": [
+                    "Gezonde mix van woningbouw en renovatie.",
+                    "Goed voor medior werkvoorbereiders."
+                ]
+            }
+        }
+    ],
+    "roles": [
+        {
+            "slug": "uitvoerder-bouw",
+            "label": "uitvoerder bouw",
+            "family": "uitvoering",
+            "seniority": "medior",
+            "commonSectors": [
+                "woningbouw",
+                "utiliteitsbouw",
+                "renovatie"
+            ],
+            "keywords": [
+                "uitvoerder",
+                "uitvoering",
+                "bouwplaats"
+            ]
+        },
+        {
+            "slug": "hoofd-uitvoerder",
+            "label": "hoofd uitvoerder",
+            "family": "uitvoering",
+            "seniority": "senior",
+            "commonSectors": [
+                "woningbouw",
+                "utiliteitsbouw",
+                "renovatie"
+            ],
+            "keywords": [
+                "hoofd uitvoerder",
+                "leidinggeven",
+                "bouwplaats"
+            ]
+        },
+        {
+            "slug": "senior-uitvoerder",
+            "label": "senior uitvoerder",
+            "family": "uitvoering",
+            "seniority": "senior",
+            "commonSectors": [
+                "woningbouw",
+                "utiliteitsbouw",
+                "renovatie"
+            ],
+            "keywords": [
+                "senior uitvoerder",
+                "planning",
+                "kwaliteit"
+            ]
+        },
+        {
+            "slug": "junior-uitvoerder",
+            "label": "junior uitvoerder",
+            "family": "uitvoering",
+            "seniority": "junior",
+            "commonSectors": [
+                "woningbouw",
+                "renovatie"
+            ],
+            "keywords": [
+                "junior uitvoerder",
+                "assistent",
+                "leren"
+            ]
+        },
+        {
+            "slug": "zelfstandig-uitvoerder",
+            "label": "zelfstandig uitvoerder",
+            "family": "uitvoering",
+            "seniority": "medior",
+            "commonSectors": [
+                "woningbouw",
+                "utiliteitsbouw",
+                "renovatie"
+            ],
+            "keywords": [
+                "zelfstandig uitvoerder",
+                "oplevering",
+                "onderaannemers"
+            ]
+        },
+        {
+            "slug": "projectleider-bouw",
+            "label": "projectleider bouw",
+            "family": "leiding",
+            "seniority": "medior",
+            "commonSectors": [
+                "woningbouw",
+                "utiliteitsbouw",
+                "renovatie"
+            ],
+            "keywords": [
+                "projectleider",
+                "bouw",
+                "budget"
+            ]
+        },
+        {
+            "slug": "allround-projectleider",
+            "label": "allround projectleider",
+            "family": "leiding",
+            "seniority": "senior",
+            "commonSectors": [
+                "woningbouw",
+                "utiliteitsbouw",
+                "renovatie"
+            ],
+            "keywords": [
+                "allround projectleider",
+                "stakeholders",
+                "planning"
+            ]
+        },
+        {
+            "slug": "projectmanager-bouw",
+            "label": "projectmanager bouw",
+            "family": "leiding",
+            "seniority": "senior",
+            "commonSectors": [
+                "utiliteitsbouw",
+                "renovatie"
+            ],
+            "keywords": [
+                "projectmanager",
+                "bouw",
+                "risico"
+            ]
+        },
+        {
+            "slug": "werkvoorbereider",
+            "label": "werkvoorbereider",
+            "family": "voorbereiding",
+            "seniority": "medior",
+            "commonSectors": [
+                "woningbouw",
+                "utiliteitsbouw",
+                "renovatie"
+            ],
+            "keywords": [
+                "werkvoorbereider",
+                "inkoop",
+                "planning"
+            ]
+        },
+        {
+            "slug": "werkvoorbereider-renovatie",
+            "label": "werkvoorbereider renovatie",
+            "family": "voorbereiding",
+            "seniority": "medior",
+            "commonSectors": [
+                "renovatie"
+            ],
+            "keywords": [
+                "renovatie",
+                "bewoners",
+                "fasering"
+            ]
+        },
+        {
+            "slug": "werkvoorbereider-utiliteitsbouw",
+            "label": "werkvoorbereider utiliteitsbouw",
+            "family": "voorbereiding",
+            "seniority": "medior",
+            "commonSectors": [
+                "utiliteitsbouw"
+            ],
+            "keywords": [
+                "utiliteit",
+                "installaties",
+                "afstemming"
+            ]
+        },
+        {
+            "slug": "werkvoorbereider-bestaande-bouw",
+            "label": "werkvoorbereider bestaande bouw",
+            "family": "voorbereiding",
+            "seniority": "medior",
+            "commonSectors": [
+                "renovatie",
+                "service-onderhoud"
+            ],
+            "keywords": [
+                "bestaande bouw",
+                "opnames",
+                "calculatie"
+            ]
+        },
+        {
+            "slug": "werkorganisator-service-onderhoud",
+            "label": "werkorganisator service & onderhoud",
+            "family": "service",
+            "seniority": "medior",
+            "commonSectors": [
+                "service-onderhoud"
+            ],
+            "keywords": [
+                "werkorganisator",
+                "service",
+                "onderhoud"
+            ]
+        },
+        {
+            "slug": "werkorganisator-mutatieonderhoud",
+            "label": "werkorganisator mutatieonderhoud",
+            "family": "service",
+            "seniority": "medior",
+            "commonSectors": [
+                "service-onderhoud",
+                "renovatie"
+            ],
+            "keywords": [
+                "mutatie",
+                "woningcorporatie",
+                "planning"
+            ]
+        },
+        {
+            "slug": "planner-service-onderhoud",
+            "label": "planner service & onderhoud",
+            "family": "service",
+            "seniority": "medior",
+            "commonSectors": [
+                "service-onderhoud"
+            ],
+            "keywords": [
+                "planner",
+                "service",
+                "afspraken"
+            ]
+        },
+        {
+            "slug": "bim-coordinator",
+            "label": "BIM coördinator",
+            "family": "bim",
+            "seniority": "medior",
+            "commonSectors": [
+                "utiliteitsbouw",
+                "renovatie"
+            ],
+            "keywords": [
+                "BIM",
+                "coördinatie",
+                "model"
+            ]
+        },
+        {
+            "slug": "bim-modelleur",
+            "label": "BIM modelleur",
+            "family": "bim",
+            "seniority": "medior",
+            "commonSectors": [
+                "utiliteitsbouw"
+            ],
+            "keywords": [
+                "BIM",
+                "modelleur",
+                "Revit"
+            ]
+        },
+        {
+            "slug": "bouwkundig-engineer",
+            "label": "bouwkundig engineer",
+            "family": "engineering",
+            "seniority": "medior",
+            "commonSectors": [
+                "utiliteitsbouw",
+                "gevelbouw"
+            ],
+            "keywords": [
+                "engineer",
+                "bouwkunde",
+                "detail"
+            ]
+        },
+        {
+            "slug": "bouwkundig-engineer-revit",
+            "label": "bouwkundig engineer (Revit)",
+            "family": "engineering",
+            "seniority": "medior",
+            "commonSectors": [
+                "utiliteitsbouw",
+                "gevelbouw"
+            ],
+            "keywords": [
+                "Revit",
+                "engineering",
+                "3D"
+            ]
+        },
+        {
+            "slug": "junior-bouwkundig-engineer",
+            "label": "junior bouwkundig engineer",
+            "family": "engineering",
+            "seniority": "junior",
+            "commonSectors": [
+                "utiliteitsbouw",
+                "gevelbouw"
+            ],
+            "keywords": [
+                "junior",
+                "engineering",
+                "leren"
+            ]
+        },
+        {
+            "slug": "gevel-engineer",
+            "label": "gevel engineer",
+            "family": "engineering",
+            "seniority": "medior",
+            "commonSectors": [
+                "gevelbouw"
+            ],
+            "keywords": [
+                "gevel",
+                "engineering",
+                "detail"
+            ]
+        },
+        {
+            "slug": "gevel-engineer-werkvoorbereider",
+            "label": "gevel engineer-werkvoorbereider",
+            "family": "engineering",
+            "seniority": "medior",
+            "commonSectors": [
+                "gevelbouw"
+            ],
+            "keywords": [
+                "gevel",
+                "werkvoorbereiding",
+                "engineering"
+            ]
+        },
+        {
+            "slug": "ontwerpmanager",
+            "label": "ontwerpmanager",
+            "family": "leiding",
+            "seniority": "senior",
+            "commonSectors": [
+                "utiliteitsbouw",
+                "renovatie"
+            ],
+            "keywords": [
+                "ontwerp",
+                "afstemming",
+                "stakeholders"
+            ]
+        },
+        {
+            "slug": "planontwikkelaar",
+            "label": "planontwikkelaar",
+            "family": "planontwikkeling",
+            "seniority": "medior",
+            "commonSectors": [
+                "woningbouw",
+                "renovatie"
+            ],
+            "keywords": [
+                "planontwikkeling",
+                "haalbaarheid",
+                "businesscase"
+            ]
+        },
+        {
+            "slug": "planontwikkelaar-renovatie",
+            "label": "planontwikkelaar renovatie",
+            "family": "planontwikkeling",
+            "seniority": "medior",
+            "commonSectors": [
+                "renovatie"
+            ],
+            "keywords": [
+                "renovatie",
+                "planontwikkeling",
+                "bewoners"
+            ]
+        },
+        {
+            "slug": "programmamanager-planontwikkeling",
+            "label": "programmamanager planontwikkeling",
+            "family": "planontwikkeling",
+            "seniority": "senior",
+            "commonSectors": [
+                "woningbouw",
+                "renovatie"
+            ],
+            "keywords": [
+                "programma",
+                "portefeuille",
+                "sturing"
+            ]
+        },
+        {
+            "slug": "calculator",
+            "label": "calculator",
+            "family": "calculatie",
+            "seniority": "medior",
+            "commonSectors": [
+                "woningbouw",
+                "utiliteitsbouw",
+                "renovatie"
+            ],
+            "keywords": [
+                "calculatie",
+                "raming",
+                "kosten"
+            ]
+        },
+        {
+            "slug": "hoofd-calculatie",
+            "label": "hoofd calculatie",
+            "family": "calculatie",
+            "seniority": "senior",
+            "commonSectors": [
+                "woningbouw",
+                "utiliteitsbouw",
+                "renovatie"
+            ],
+            "keywords": [
+                "leiding",
+                "calculatie",
+                "tender"
+            ]
+        },
+        {
+            "slug": "coordinator-garantie-kwaliteit",
+            "label": "coördinator garantie & kwaliteit",
+            "family": "kwaliteit",
+            "seniority": "medior",
+            "commonSectors": [
+                "woningbouw",
+                "renovatie"
+            ],
+            "keywords": [
+                "kwaliteit",
+                "garantie",
+                "oplevering"
+            ]
+        },
+        {
+            "slug": "materieelcoordinator",
+            "label": "materieelcoördinator",
+            "family": "support",
+            "seniority": "medior",
+            "commonSectors": [
+                "woningbouw",
+                "utiliteitsbouw",
+                "renovatie"
+            ],
+            "keywords": [
+                "materieel",
+                "logistiek",
+                "planning"
+            ]
+        },
+        {
+            "slug": "servicecoordinator",
+            "label": "servicecoördinator",
+            "family": "service",
+            "seniority": "medior",
+            "commonSectors": [
+                "service-onderhoud"
+            ],
+            "keywords": [
+                "service",
+                "coördinatie",
+                "klant"
+            ]
+        },
+        {
+            "slug": "sociaal-projectbegeleider",
+            "label": "sociaal projectbegeleider",
+            "family": "bewoners",
+            "seniority": "medior",
+            "commonSectors": [
+                "renovatie",
+                "woningbouw"
+            ],
+            "keywords": [
+                "sociaal",
+                "communicatie",
+                "project"
+            ]
+        },
+        {
+            "slug": "bewonersbegeleider",
+            "label": "bewonersbegeleider",
+            "family": "bewoners",
+            "seniority": "medior",
+            "commonSectors": [
+                "renovatie"
+            ],
+            "keywords": [
+                "bewoners",
+                "communicatie",
+                "overlast"
+            ]
+        },
+        {
+            "slug": "commercieel-medewerker-binnendienst-bouw",
+            "label": "commercieel medewerker binnendienst (bouw)",
+            "family": "commercieel",
+            "seniority": "medior",
+            "commonSectors": [
+                "woningbouw",
+                "utiliteitsbouw"
+            ],
+            "keywords": [
+                "commercieel",
+                "binnendienst",
+                "aanbieding"
+            ]
+        }
+    ],
+    "salaryGuides": [
+        {
+            "roleSlug": "werkvoorbereider",
+            "currency": "EUR",
+            "ranges": [
+                {
+                    "seniority": "junior",
+                    "min": 3200,
+                    "max": 4200,
+                    "period": "month"
+                },
+                {
+                    "seniority": "medior",
+                    "min": 4200,
+                    "max": 5200,
+                    "period": "month"
+                },
+                {
+                    "seniority": "senior",
+                    "min": 5200,
+                    "max": 6500,
+                    "period": "month"
+                }
+            ],
+            "drivers": [
+                "Sector (renovatie vs utiliteit)",
+                "Projectgrootte en complexiteit",
+                "Ervaring met inkoop en onderaannemers",
+                "Ervaring met BIM/Revit en planningstools"
+            ]
+        },
+        {
+            "roleSlug": "uitvoerder-bouw",
+            "currency": "EUR",
+            "ranges": [
+                {
+                    "seniority": "junior",
+                    "min": 3200,
+                    "max": 4300,
+                    "period": "month"
+                },
+                {
+                    "seniority": "medior",
+                    "min": 4300,
+                    "max": 5600,
+                    "period": "month"
+                },
+                {
+                    "seniority": "senior",
+                    "min": 5600,
+                    "max": 7000,
+                    "period": "month"
+                }
+            ],
+            "drivers": [
+                "Type project (woningbouw, utiliteit, renovatie)",
+                "Leidinggeven aan onderaannemers",
+                "Kwaliteit/veiligheid focus",
+                "Planning en opleverdiscipline"
+            ]
+        }
+    ],
+    "placements": [
+        {
+            "id": "case-001",
+            "intent": "werkgevers",
+            "roleSlug": "werkvoorbereider-renovatie",
+            "regionSlug": "utrecht",
+            "sector": "renovatie",
+            "service": "interim-zzp",
+            "timeToHireDays": 12,
+            "summary": "Interim werkvoorbereider renovatie geplaatst voor een project met fasering en bewonerscommunicatie.",
+            "proofPoints": [
+                "Start binnen 2 weken",
+                "Ervaring met opnames en onderaannemers",
+                "Aansluiting op bewonersbegeleiding en planning"
+            ]
+        },
+        {
+            "id": "case-002",
+            "intent": "werkgevers",
+            "roleSlug": "hoofd-uitvoerder",
+            "regionSlug": "rotterdam",
+            "sector": "utiliteitsbouw",
+            "service": "werving-selectie",
+            "timeToHireDays": 28,
+            "summary": "Hoofd uitvoerder ingevuld voor utiliteitsproject met meerdere onderaannemers en strakke opleverdatum.",
+            "proofPoints": [
+                "Sterke bouwplaatsorganisatie",
+                "Kwaliteit- en planningssturing",
+                "Ervaring met complexe stakeholders"
+            ]
+        }
+    ],
+    "vacancies": [
+        {
+            "slug": "werkvoorbereider-renovatie-utrecht-interim",
+            "title": "Werkvoorbereider Renovatie (Interim/ZZP) – Utrecht",
+            "intent": "kandidaten",
+            "roleSlug": "werkvoorbereider-renovatie",
+            "regionSlug": "utrecht",
+            "sector": "renovatie",
+            "service": "interim-zzp",
+            "employmentType": "CONTRACTOR",
+            "salary": {
+                "currency": "EUR",
+                "min": 65,
+                "max": 85,
+                "period": "hour"
+            },
+            "highlights": [
+                "Start binnen 2 weken",
+                "Project met fasering en bewonerscontact",
+                "Samenwerking met bewonersbegeleider"
+            ],
+            "requirements": [
+                "Ervaring als werkvoorbereider in renovatie",
+                "Sterk in planning en inkoop",
+                "Communicatief vaardig richting bewoners en partners"
+            ],
+            "callToAction": "Reageer en ontvang binnen 24 uur terugkoppeling (demo)."
+        },
+        {
+            "slug": "uitvoerder-bouw-rotterdam-vast",
+            "title": "Uitvoerder Bouw – Rotterdam (Vast)",
+            "intent": "kandidaten",
+            "roleSlug": "uitvoerder-bouw",
+            "regionSlug": "rotterdam",
+            "sector": "woningbouw",
+            "service": "werving-selectie",
+            "employmentType": "FULL_TIME",
+            "salary": {
+                "currency": "EUR",
+                "min": 4500,
+                "max": 5800,
+                "period": "month"
+            },
+            "highlights": [
+                "Woningbouwproject met duidelijke fases",
+                "Sterk team met korte lijnen",
+                "Ruimte om door te groeien naar hoofd uitvoerder"
+            ],
+            "requirements": [
+                "Ervaring als uitvoerder",
+                "Sterk in aansturing onderaannemers",
+                "Focus op kwaliteit, veiligheid en planning"
+            ],
+            "callToAction": "Plan een kennismaking (demo)."
+        }
+    ],
+    "generationRules": {
+        "siteRoutes": {
+            "werkgeversHub": "/werkgevers",
+            "kandidatenHub": "/kandidaten",
+            "vacaturesHub": "/vacatures",
+            "salaryHub": "/kandidaten/salaris"
+        },
+        "indexingGate": {
+            "minFaqs": 6,
+            "requireLocalMarketSnapshot": true,
+            "requireAtLeastOneProofOrDataBlock": true
+        },
+        "roleRegionPairsToGenerate": [
+            {
+                "roleSlug": "werkvoorbereider",
+                "regionSlug": "utrecht"
+            },
+            {
+                "roleSlug": "werkvoorbereider",
+                "regionSlug": "amsterdam"
+            },
+            {
+                "roleSlug": "werkvoorbereider",
+                "regionSlug": "rotterdam"
+            },
+            {
+                "roleSlug": "werkvoorbereider-renovatie",
+                "regionSlug": "utrecht"
+            },
+            {
+                "roleSlug": "uitvoerder-bouw",
+                "regionSlug": "rotterdam"
+            },
+            {
+                "roleSlug": "hoofd-uitvoerder",
+                "regionSlug": "rotterdam"
+            },
+            {
+                "roleSlug": "bim-coordinator",
+                "regionSlug": "amsterdam"
+            },
+            {
+                "roleSlug": "bouwkundig-engineer-revit",
+                "regionSlug": "eindhoven"
+            },
+            {
+                "roleSlug": "planner-service-onderhoud",
+                "regionSlug": "den-haag"
+            },
+            {
+                "roleSlug": "bewonersbegeleider",
+                "regionSlug": "utrecht"
+            }
+        ]
+    },
+    "faqTemplates": {
+        "werkgevers": [
+            {
+                "key": "default",
+                "items": [
+                    {
+                        "q": "Kunnen jullie deze rol ook als interim/ZZP invullen?",
+                        "a": "Ja. We werken met interim en ZZP-profielen. We matchen op beschikbaarheid, projecttype en gewenste startdatum."
+                    },
+                    {
+                        "q": "Hoe snel kunnen jullie kandidaten voorstellen?",
+                        "a": "In de demo tonen we 3–7 werkdagen. In de praktijk hangt dit af van rol, regio, sector en schaarste."
+                    },
+                    {
+                        "q": "Wat is jullie werkwijze?",
+                        "a": "Intake → profiel en scorecard → search → shortlist → interviews → aanbieding → nazorg."
+                    },
+                    {
+                        "q": "Doen jullie ook screening en referenties?",
+                        "a": "Ja. In de demo tonen we screening op ervaring, projectomvang, samenwerking en kwaliteit/veiligheid."
+                    },
+                    {
+                        "q": "Wat maakt jullie anders dan algemene bureaus?",
+                        "a": "Focus op bouwrollen en een vaste aanpak met scorecards, marktdata en snelle feedbackloops."
+                    },
+                    {
+                        "q": "Werken jullie landelijk?",
+                        "a": "Ja, met focus op regio’s waar we actief zijn en kandidatennetwerken hebben."
+                    }
+                ]
+            }
+        ],
+        "kandidaten": [
+            {
+                "key": "default",
+                "items": [
+                    {
+                        "q": "Hebben jullie vacatures voor interim/ZZP?",
+                        "a": "Ja. We tonen interim/ZZP opdrachten per rol en regio, met snelle terugkoppeling."
+                    },
+                    {
+                        "q": "Helpen jullie ook met cv en voorbereiding?",
+                        "a": "Ja. We geven feedback op cv, profiel en voorbereiding op gesprekken (rolspecifiek)."
+                    },
+                    {
+                        "q": "Wat kan ik verdienen in deze rol?",
+                        "a": "We tonen bandbreedtes per senioriteit en leggen uit welke factoren het verschil maken."
+                    },
+                    {
+                        "q": "Hoe verloopt het sollicitatieproces?",
+                        "a": "Kennismaking → match → voorstellen → gesprek(ken) → aanbod → start."
+                    },
+                    {
+                        "q": "Moet ik altijd op locatie werken?",
+                        "a": "In bouwrollen is locatie vaak belangrijk. We benoemen per rol en regio wat gebruikelijk is."
+                    },
+                    {
+                        "q": "Kan ik doorgroeien via jullie?",
+                        "a": "Ja. We beschrijven groeipaden (bijvoorbeeld uitvoerder → hoofd uitvoerder)."
+                    }
+                ]
+            }
+        ]
+    }
+}
